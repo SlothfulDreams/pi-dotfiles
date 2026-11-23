@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.4.0",
+  "lastChangelogVersion": "1.5.2",
   "theme": "github-dark-default",
   "defaultProvider": "anthropic",
   "defaultModel": "claude-opus-5-5",
@@ -9,11 +9,12 @@
   ],
   "enabledModels": [
     "anthropic/claude-opus-5-5",
-    "openai-codex/gpt-6-astra",
+    "anthropic/claude-fable-5-2",
     "openai-codex/gpt-6-luna",
-    "openai-codex/gpt-6-sol",
     "xai/grok-4.7",
-    "anthropic/claude-fable-5-1"
+    "openai-codex/gpt-6.2-sol",
+    "openai-codex/gpt-6.2-astra",
+    "amazon-bedrock/us.moonshotai.kimi-k3.1"
   ],
   "packages": [
     "npm:pi-web-access",
@@ -23,11 +24,11 @@
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:@juicesharp/rpiv-todo",
     "npm:@juicesharp/rpiv-btw",
-    "git:github.com/paoloanzn/pi-black",
     "npm:pi-subagents",
     "npm:@aliou/pi-processes",
     "npm:pi-intercom",
-    "npm:@rahularya01/pi-cursor"
+    "npm:@rahularya01/pi-cursor",
+    "git:github.com/SlothfulDreams/pi-cc-bridge"
   ],
   "compaction": {
     "enabled": true,
@@ -51,5 +52,11 @@
   },
   "treeFilterMode": "default",
   "tuiMode": "fullscreen",
-  "transport": "auto"
+  "transport": "auto",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.47.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.88.0",
+    "{\"source\":\"npm:@rahularya01/pi-cursor\",\"scope\":\"user\"}": "1.4.39",
+    "{\"source\":\"npm:@aliou/pi-processes\",\"scope\":\"user\"}": "0.13.6"
+  }
 }

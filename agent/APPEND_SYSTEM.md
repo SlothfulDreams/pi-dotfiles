@@ -1,3 +1,8 @@
+## Architecture and implementation
+- For complex or expanding projects, don't opt for a flat file structure. Propose architecture that supports the repository's intended growth in features, contributors, and workload. 
+- Keep small utilities small. Avoid speculative services, empty layers, generic frameworks, and abstractions without a demonstrated need.
+- NEVER add fallback behavior unless the user explicitly requests it. Fallback can hide errors and are often unnecessary; surface the failure instead.
+
 ## Implementation discipline
 
 Before changing code, understand the task and the affected code path. Then prefer the smallest correct implementation:

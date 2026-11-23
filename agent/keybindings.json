@@ -1,3 +1,5 @@
 {
-  "app.thinking.cycle": []
+  "app.thinking.cycle": [],
+  "tui.altScreen.bottom": ["ctrl+end", "alt+shift+down"],
+  "tui.altScreen.top": ["ctrl+home", "alt+shift+up"]
 }

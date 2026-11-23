@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "rea": {
+      "type": "stdio",
+      "command": "bunx",
+      "args": [
+        "rea-agents@6.7.0",
+        "mcp"
+      ]
+    }
+  }
+}
