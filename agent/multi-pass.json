@@ -14,7 +14,9 @@
       "name": "anthropic",
       "baseProvider": "anthropic",
       "members": [
-        "anthropic-2"
+        "anthropic",
+        "anthropic-2",
+        "anthropic-3"
       ],
       "enabled": true
     }
