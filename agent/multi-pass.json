@@ -1,0 +1,27 @@
+{
+  "subscriptions": [
+    {
+      "provider": "anthropic",
+      "index": 2
+    },
+    {
+      "provider": "anthropic",
+      "index": 3
+    }
+  ],
+  "pools": [
+    {
+      "name": "anthropic",
+      "baseProvider": "anthropic",
+      "members": [
+        "anthropic-2"
+      ],
+      "enabled": true
+    }
+  ],
+  "chains": [],
+  "presets": [],
+  "statusBar": false,
+  "interceptModel": false,
+  "tokenKeeper": false
+}

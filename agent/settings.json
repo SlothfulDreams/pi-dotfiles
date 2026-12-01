@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.7.0",
   "theme": "github-dark-default",
   "defaultProvider": "anthropic",
   "defaultModel": "claude-opus-5-5",
@@ -28,7 +28,8 @@
     "npm:@aliou/pi-processes",
     "npm:pi-intercom",
     "npm:@rahularya01/pi-cursor",
-    "git:github.com/SlothfulDreams/pi-cc-bridge"
+    "git:github.com/SlothfulDreams/pi-cc-bridge",
+    "npm:pi-multi-pass"
   ],
   "compaction": {
     "enabled": true,
@@ -42,7 +43,6 @@
   },
   "showHardwareCursor": false,
   "editorPaddingX": 0,
-  "showCacheMissNotices": true,
   "steeringMode": "one-at-a-time",
   "defaultProjectTrust": "always",
   "doubleEscapeAction": "tree",
@@ -54,9 +54,15 @@
   "tuiMode": "fullscreen",
   "transport": "auto",
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.47.0",
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.88.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:@rahularya01/pi-cursor\",\"scope\":\"user\"}": "1.4.39",
-    "{\"source\":\"npm:@aliou/pi-processes\",\"scope\":\"user\"}": "0.13.6"
+    "{\"source\":\"npm:@aliou/pi-processes\",\"scope\":\"user\"}": "0.13.9"
+  },
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
   }
 }
