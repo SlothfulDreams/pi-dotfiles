@@ -29,7 +29,8 @@
     "npm:pi-intercom",
     "npm:@rahularya01/pi-cursor",
     "git:github.com/SlothfulDreams/pi-cc-bridge",
-    "npm:pi-multi-pass"
+    "npm:pi-multi-pass",
+    "git:github.com/SlothfulDreams/pi-mpl-chart"
   ],
   "compaction": {
     "enabled": true,
