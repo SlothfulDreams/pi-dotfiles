@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.8.0",
   "theme": "github-dark-default",
   "defaultProvider": "anthropic",
   "defaultModel": "claude-opus-5-5",
@@ -14,7 +14,7 @@
     "xai/grok-4.7",
     "openai-codex/gpt-6.2-sol",
     "openai-codex/gpt-6.2-astra",
-    "amazon-bedrock/us.moonshotai.kimi-k3.1"
+    "vercel-ai-gateway/google/gemini-4-neon"
   ],
   "packages": [
     "npm:pi-web-access",
